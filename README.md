@@ -1,5 +1,9 @@
 Housing Market Trends: An Analysis of Sale Price and Features Using Tableau
 
+
+tableau project link: https://public.tableau.com/app/profile/varshitha.parasa/viz/VisualizingHousingMarketTrendsAnAnalysisofSalePricesandFeaturesusingTableau_17875820173400/Dashboard1?publish=yes
+
+
 Interactive Tableau Dashboard
 
 An interactive Tableau dashboard analyzing housing market trends by examining sale prices, property features, locations, and other important housing attributes. The project is designed to help buyers, sellers, real-estate analysts, and investors understand pricing patterns and make data-driven decisions.
